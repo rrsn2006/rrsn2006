@@ -1,20 +1,24 @@
 ### Hi, I'm Ritesh Sharma
 
-I'm building **Trajectry** — an AI-native recruitment and labor market intelligence platform that understands careers semantically and matches candidates to opportunities using LLM-driven pipelines, not keyword search.
+I'm building **Trajectry** — an AI-native recruitment and labour market intelligence platform that treats careers as trajectories, not keywords. I'm using LLM-driven workflows and an ontology-backed data model to match people to opportunities based on how their skills and experiences actually evolve over time, not just what's written in a job title.
+
+---
+
+#### Background
+
+Before Trajectry, I spent 15+ years in hard industrial environments (robotics, EV charging, traffic systems) fixing messy, high-stakes problems. As Program and then Operations Director for a EUR 50M+ robotics portfolio, I turned a set of overrunning projects with demanding tier-one OEMs into a profitable, cash-generating business by rebuilding the operating system: SIPOC and 8D to find where value was leaking, new governance to close the "95% done" tail, and a disciplined approach to change orders and upsell. Earlier, I took a big personal risk by leaving India for TU Delft's aerospace programme with almost no financial buffer, paying my way through a combination of scholarship, student assistant roles and odd jobs.
 
 ---
 
 #### What I'm Building
 
-A full-stack product that ingests labor market data, builds semantic understanding of industries and professions, and delivers personalized career intelligence — including company discovery, job matching, skill gap analysis, and outreach automation.
+Technically, Trajectry is a full-stack product: labour market data ingestion, ontology-backed normalisation (9,200+ cross-vocabulary mappings), LLM-based entity extraction and reasoning, a career intelligence layer (skill gaps, transition paths, positioning), and multi-provider contact enrichment. It's built with a Python/FastAPI backend, Next.js 15 frontend, PostgreSQL, LangGraph orchestration and LiveKit for real-time, voice-based onboarding agents — all instrumented with distributed tracing so I can observe and iterate on real usage.
 
-**How it works:**
-- A stateful multi-node workflow engine with entity extraction, ontology-backed normalization (9,200+ cross-vocabulary mappings), and tiered semantic search
-- A career intelligence layer that generates skill gap analyses, transition paths, and positioning advice tailored to each candidate
-- A multi-provider contact enrichment pipeline with compliance built in (suppression lists, rate limiting, unsubscribe handling)
-- A voice-based onboarding agent that collects structured profile data through natural conversation
+---
 
-**Stack:** Python/FastAPI backend, Next.js 15 frontend, PostgreSQL, LangGraph orchestration, LiveKit for real-time voice — all instrumented with distributed tracing for production observability.
+#### Why Me
+
+I'm an outlier less because of the tech stack and more because I reliably do the hard, boring work in ambiguous environments: I move countries without a safety net, fix messy portfolios with sceptical senior stakeholders, and now I'm applying that same stubbornness and systems thinking to a problem I care about deeply — helping people find work they're actually suited for instead of getting lost in keyword filters.
 
 ---
 
@@ -26,4 +30,4 @@ Much of my recent work lives in private repositories. Some contribution activity
 
 #### Get in Touch
 
-Open to conversations about AI applications in recruitment, labor market intelligence, and career tech.
+Open to conversations about AI applications in recruitment, labour market intelligence, and career tech.
